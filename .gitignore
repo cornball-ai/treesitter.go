@@ -1,0 +1,7 @@
+*.o
+*.so
+*.dll
+.Rhistory
+.RData
+src/*.o
+src/tree_sitter/*.o

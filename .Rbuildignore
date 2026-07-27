@@ -1,0 +1,6 @@
+^\.github$
+^\.git$
+^\.gitignore$
+^PROVENANCE$
+\.o$
+\.(so|dll)$

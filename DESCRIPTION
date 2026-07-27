@@ -1,0 +1,20 @@
+Package: treesitter.go
+Title: 'Go' Grammar for 'Tree-Sitter'
+Version: 0.0.1
+Authors@R: c(
+    person("Troy", "Hernandez", , "troy@cornball.ai", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0005-4248-604X")),
+    person("cornball.ai", role = "cph"),
+    person("Tree-sitter authors", role = "cph",
+           comment = "tree-sitter-go grammar, parser.c, and C headers"))
+Description: Provides bindings to a 'Go' grammar for 'Tree-sitter', to be
+    used alongside a tree-sitter runtime such as the 'treesitter' or
+    'bonsaisitter' package. 'Tree-sitter' builds concrete syntax trees for
+    source files and can efficiently update them as the source is edited.
+License: MIT + file LICENSE
+URL: https://github.com/cornball-ai/treesitter.go
+BugReports: https://github.com/cornball-ai/treesitter.go/issues
+Depends: R (>= 4.3.0)
+Suggests: tinytest, treesitter
+Encoding: UTF-8
+NeedsCompilation: yes
