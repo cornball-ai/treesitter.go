@@ -30,8 +30,16 @@ jobs:
     # pinned, not -latest: the apt sources below hardcode noble
     runs-on: ubuntu-24.04
 
+    # The site library is root-owned, and remotes::install_github() runs as the
+    # runner user, so give it a writable lib it can reach. Outside the workspace
+    # so `R CMD build .` doesn't sweep it into the tarball.
+    env:
+      R_LIBS_USER: /tmp/Rlib
+
     steps:
       - uses: actions/checkout@v6
+
+      - run: mkdir -p /tmp/Rlib
 
       - name: r2u and R
         run: |
